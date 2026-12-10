@@ -17,7 +17,7 @@
     "@astrojs/rss": "^4.0.19",
     "@astrojs/sitemap": "^3.7.4",
     "@fontsource/lato": "^5.3.0",
-    "@fontsource/montserrat": "^5.3.0",
+    "@fontsource/montserrat": "^5.3.1",
     "astro": "^7.3.2",
     "marked": "^18.0.12"
   },
